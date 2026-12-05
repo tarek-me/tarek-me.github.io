@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const projectsLink = links.querySelector('a[href$="projects.html"]');
   if (projectsLink) {
     const projectPages = [
-      ['Heat Transfer & Equipment Design', 'heat-transfer.html'],
+      ['HT & Equipment Design', 'heat-transfer.html'],
       ['Human-Following Smart Cart', 'smart-cart.html'],
       ['ROS Rider', 'ros-rider.html'],
       ['Excavator EC650', 'excavator-ec650.html'],
