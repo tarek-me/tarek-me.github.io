@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    
+    <linearGradient id="outerShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A5276" />
+      <stop offset="35%" stop-color="#5DADE2" />
+      <stop offset="70%" stop-color="#1B4F72" />
+      <stop offset="100%" stop-color="#48C9B0" />
+    </linearGradient>
+
+    <linearGradient id="shieldRimGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E2F44" />
+      <stop offset="50%" stop-color="#2E86C1" />
+      <stop offset="100%" stop-color="#76D7C4" />
+    </linearGradient>
+
+    <linearGradient id="letterTGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#154360" />
+      <stop offset="45%" stop-color="#5499C7" />
+      <stop offset="100%" stop-color="#117864" />
+    </linearGradient>
+
+    <linearGradient id="swooshGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E2F44" />
+      <stop offset="40%" stop-color="#1F618D" />
+      <stop offset="75%" stop-color="#3498DB" />
+      <stop offset="100%" stop-color="#48C9B0" />
+    </linearGradient>
+
+    
+    <mask id="swooshCutout">
+      <rect width="500" height="500" fill="white" />
+      
+      <path d="M 150 355 C 215 280, 310 230, 385 110" fill="none" stroke="black" stroke-width="28" stroke-linecap="round" />
+    </mask>
+  </defs>
+
+  
+  <g mask="url(#swooshCutout)">
+    
+    
+    <path d="M 250 65 L 385 112 L 385 225 C 385 325, 325 395, 250 435 C 175 395, 115 325, 115 225 L 115 112 Z" fill="none" stroke="url(#outerShieldGrad)" stroke-width="18" stroke-linejoin="miter" />
+    
+    
+    <path d="M 250 73 L 377 117 L 377 225 C 377 319, 320 386, 250 425 C 180 386, 123 319, 123 225 L 123 117 Z" fill="none" stroke="url(#shieldRimGrad)" stroke-width="4" />
+
+    
+    <path d="M 155 135 L 155 222 C 155 295, 198 348, 250 378 C 302 348, 345 295, 345 222 L 345 148" fill="none" stroke="url(#outerShieldGrad)" stroke-width="11" stroke-linecap="round" />
+
+    
+    <path d="M 182 142 
+             L 318 142 
+             L 318 175 
+             L 308 175 
+             C 305 158, 296 154, 275 154 
+             L 264 154 
+             L 264 312 
+             C 264 326, 268 331, 282 333 
+             L 282 341 
+             L 218 341 
+             L 218 333 
+             C 232 331, 236 326, 236 312 
+             L 236 154 
+             L 225 154 
+             C 204 154, 195 158, 192 175 
+             L 182 175 Z" fill="url(#letterTGrad)" stroke="#0E2F44" stroke-width="2" />
+  </g>
+
+  
+  <g>
+    
+    <path d="M 142 365 
+             C 185 285, 295 235, 372 115 
+             L 386 125 
+             C 312 252, 200 296, 142 365 Z" fill="url(#swooshGrad)" />
+
+    
+    <polygon points="398,82 350,115 373,122 388,143" fill="url(#swooshGrad)" />
+    
+    
+    <path d="M 155 348 C 205 278, 305 230, 376 118" fill="none" stroke="#A3E4D7" stroke-width="2" stroke-opacity="0.7" />
+  </g>
+</svg>
